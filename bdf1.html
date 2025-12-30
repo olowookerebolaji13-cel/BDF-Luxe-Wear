@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BDF Luxe Wear</title>
+<meta name="description" content="BDF Luxe Wear – premium streetwear, accessories, and everyday essentials for men and women. Order online today!">
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: beige;
+        color: #000;
+        padding: 20px;
+    }
+
+    header {
+        background-color: black;
+        color: gold;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 2em;
+    }
+
+    header .contact {
+        text-align: right;
+        font-size: 0.9em;
+    }
+
+    header .contact a {
+        color: gold;
+        text-decoration: none;
+        display: block;
+    }
+
+    main {
+        padding: 20px 40px;
+    }
+
+    section {
+        margin-bottom: 50px;
+    }
+
+    section h2{
+        color: gold;
+    }
+
+    section h2 {
+        font-size: 1.5em;
+        border-bottom: 2px solid gold;
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+    }
+
+    .product-grid {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .product-grid img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border: 2px solid gold;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: transform 0.3s;
+    }
+
+    .product-grid img:hover {
+        transform: scale(1.05);
+    }
+
+    form {
+        background-color: black;
+        color: gold;
+        padding: 20px;
+        border-radius: 8px;
+        max-width: 700px;
+        margin: auto;
+    }
+
+    form label {
+        display: block;
+        margin: 10px 0 5px;
+    }
+
+    form input, form select, form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: none;
+        border-radius: 4px;
+    }
+
+    form button {
+        background-color: gold;
+        color: black;
+        border: none;
+        padding: 10px 15px;
+        font-size: 1em;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    form button:hover {
+        background-color: #daa520;
+    }
+
+    .product-select {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .product-select label {
+        background: #111;
+        padding: 8px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .success-msg, .error-msg {
+        display: none;
+        padding: 12px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        text-align: center;
+        font-weight: bold;
+    }
+    .success-msg { background-color: green; color: white; }
+    .error-msg { background-color: red; color: white; }
+
+    @media (max-width: 768px) {
+        .product-grid {
+            justify-content: center;
+        }
+        .product-grid img {
+            width: 120px;
+            height: 120px;
+        }
+        header {
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 10px;
+        }
+        header .contact {
+            text-align: left;
+            font-size: 0.8em;
+        }
+        form {
+            max-width: 100%;
+            padding: 15px;
+        }
+    }
+    footer a:hover {
+    color: #daa520;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo" style="display: flex;">
+        <img src="BDF LOGO 3.png" alt="BDF Luxe Wear Logo" height="150" width="auto">
+        <h1 style="padding-top: 35px; padding-left: 0px;">BDF Luxe Wear</h1>
+    </div>
+</header>
+
+<main>
+  <h1>Welcome to BDF Luxe Wear !</h1>
+<!-- Product Categories -->
+<!-- (All your product sections remain exactly as you have written them) -->
+
+<section>
+    <h2>Check Out Our Outfits</h2>
+    <h2>For Him</h2>
+    <h3>Joggers</h3>
+    <div class="product-grid">
+        <img src="JOGGER.jpg" alt="Jogger 1">
+        <img src="jogger 2.jfif" alt="Jogger 2">
+        <img src="jogger 3.jfif" alt="Jogger 3">
+        <img src="jogger short.jfif" alt="Jogger 4">
+        <img src="jogger short 2.jfif" alt="Jogger 5">
+    </div>
+</section>
+
+<section>
+    <h3>Baggy Pants</h3>
+    <div class="product-grid">
+        <img src="bagg1.jfif" alt="Baggy 1">
+        <img src="baggy2.jfif" alt="Baggy 2">
+        <img src="bagg 3.jfif" alt="Baggy 3">
+        <img src="baggy 4.jfif" alt="Baggy 4">
+        <img src="baggy 5.jfif" alt="Baggy 5">
+    </div>
+</section>
+
+<section>
+    <h3>Nicker</h3>
+    <div class="product-grid">
+        <img src="sh3 (1).jpg" alt="Nicker">
+        <img src="sh3 (1).jfif" alt="Nicker">
+        <img src="sh3 (2).jfif" alt="Nicker">
+        <img src="sh3 (3).jfif" alt="Nicker">
+        <img src="sh3 (4).jfif" alt="Nicker">
+    </div>
+</section>
+
+<section>
+    <h3>Jacket</h3>
+    <div class="product-grid">
+        <img src="jj5 (5).jfif" alt="Jacket">
+        <img src="jj5 (4).jfif" alt="Jacket">
+        <img src="jj5 (3).jfif" alt="Jacket">
+        <img src="jj5 (2).jfif" alt="Jacket">
+        <img src="jj5 (1).jfif" alt="Jacket">
+    </div>
+</section>
+
+<section>
+    <h3>Jersey</h3>
+    <div class="product-grid">
+        <img src="mj1.jfif" alt="Jersey">
+        <img src="mj2.jfif" alt="Jersey">
+        <img src="mj3.jfif" alt="Jersey">
+        <img src="mj4.jfif" alt="Jersey">
+        <img src="mj5.jfif" alt="Jersey">
+    </div>
+</section>
+
+
+<section>
+    <h3>Polo</h3>
+    <div class="product-grid">
+        <img src="polo1.jfif" alt="Top 1">
+        <img src="polo2.jfif" alt="Top 2">
+        <img src="top 1.jfif" alt="Top 3">
+        <img src="polo 4.jfif" alt="Top 4">
+        <img src="polo3.jfif" alt="Top 5">
+    </div>
+</section>
+
+<section>
+    <h3>Hoodies</h3>
+    <div class="product-grid">
+        <img src="hodie 1.jfif" alt="Hoodie 1">
+        <img src="hoodie 2.jfif" alt="Hoodie 2">
+        <img src="hoodie3.jfif" alt="Hoodie 3">
+        <img src="hoodie 4.jfif" alt="Hoodie 4">
+        <img src="hoodie 5.jfif" alt="Hoodie 5">
+    </div>
+</section>
+
+<section>
+    <h3>Armless</h3>
+    <div class="product-grid">
+        <img src="a1.jfif" alt="Armless">
+        <img src="a2.jfif" alt="Armless">
+        <img src="A3.jfif" alt="Armless">
+        <img src="a4.jfif" alt="Armless">
+        <img src="a5.jfif" alt="Armless">
+    </div>
+</section>
+
+<section>
+    <h3>Crop Tops</h3>
+    <div class="product-grid">
+        <img src="crop top1.jfif" alt="Crop Top 1">
+        <img src="crop top2.jfif" alt="Crop Top 2">
+        <img src="crop top 3.jfif" alt="Crop Top 3">
+        <img src="crop top 4.jfif" alt="Crop Top 4">
+        <img src="crop top5.jfif" alt="Crop Top 5">
+    </div>
+</section>
+
+<section>
+    <h3>Boxers</h3>
+    <div class="product-grid">
+        <img src="b1.jfif" alt="Boxers">
+        <img src="b2.jfif" alt="Boxers">
+        <img src="b3.jfif" alt="Boxers">
+        <img src="b4.jfif" alt="Boxers">
+        <img src="b5.jfif" alt="Boxers">
+    </div>
+</section>
+
+
+<section>
+    <h3>Singlet</h3>
+    <div class="product-grid">
+        <img src="s1.jfif" alt="Singlet">
+        <img src="s2.jfif" alt="singlet">
+        <img src="s3.jfif" alt="singlet">
+        <img src="s4.jfif" alt="singlet">
+        <img src="s5.jfif" alt="singlet">
+    </div>
+</section>
+
+<section>
+    <h3>Face Caps</h3>
+    <div class="product-grid">
+        <img src="cap1.jfif" alt="Cap 1">
+        <img src="cap2.jfif" alt="Cap 2">
+        <img src="cap 3.jfif" alt="Cap 3">
+        <img src="cap 4.jfif" alt="Cap 4">
+        <img src="cap5.jfif" alt="Cap 5">
+    </div>
+</section>
+
+<section>
+    <h3>Eye Glasses</h3>
+    <div class="product-grid">
+        <img src="e1.jfif" alt="Eye Glasses">
+        <img src="e2.jfif" alt="Eye Glasses">
+        <img src="e3.jfif" alt="Eye Glasses">
+        <img src="e4.jfif" alt="Eye Glasses">
+        <img src="e5.jfif" alt="Eye Glasses">
+    </div>
+</section>
+
+<section>
+    <h3>Belts</h3>
+    <div class="product-grid">
+        <img src="belt1.jfif" alt="Belt 1">
+        <img src="belt2.jfif" alt="Belt 2">
+        <img src="belt4.jfif" alt="Belt 3">
+        <img src="belt.webp" alt="Belt 4">
+        <img src="belt6.jfif" alt="Belt 5">
+    </div>
+</section>
+
+<section>
+    <h3>Corporate Shoe</h3>
+    <div class="product-grid">
+        <img src="cs1.jfif" alt="Corporate Shoe">
+        <img src="cs2.webp" alt="Corporate Shoe">
+        <img src="cs3.jfif" alt="Corporate Shoe">
+        <img src="cs4.jfif" alt="Corporate Shoe">
+        <img src="cs5.jfif" alt="Corporate Shoe">
+    </div>
+    </section>
+
+
+<section>
+    <h3>Shoes</h3>
+    <div class="product-grid">
+        <img src="shoe1.jfif" alt="Shoes 1">
+        <img src="sheo2.jfif" alt="Shoes 2">
+        <img src="shoe 3.jfif" alt="Shoes 3">
+        <img src="shoe 4.jfif" alt="Shoes 4">
+        <img src="shoe5.jfif" alt="Shoes 5">
+    </div></section>
+
+    <section>
+    <h3>Palm</h3>
+    <div class="product-grid">
+        <img src="p1.jfif" alt="Palm">
+        <img src="p2.jfif" alt="Palm">
+        <img src="p3.jfif" alt="Palm">
+        <img src="p4.jfif" alt="Palm">
+        <img src="p5.jfif" alt="Palm">
+    </div>
+    </section>
+
+<section>
+    <h3>Casual Footwears</h3>
+    <div class="product-grid">
+        <img src="SLIPPER1.jfif" alt="SLIPPER">
+        <img src="SLIPPER2.jfif" alt="SLIPPER">
+        <img src="SLIPPER3.jfif" alt="SLIPPER">
+        <img src="sli5.jfif" alt="SLIPPER">
+        <img src="sli6.jfif" alt="SLIPPER">
+    </div>
+</section>
+
+<section>
+    <h3>Wrist Watch</h3>
+    <div class="product-grid">
+        <img src="w1.jfif" alt="Wrist Watch">
+        <img src="w2.jfif" alt="Wrist Watch">
+        <img src="w3.jfif" alt="Wrist Watch">
+        <img src="w4.jfif" alt="Wrist Watch">
+        <img src="w5.jpg" alt="Wrist Watch">
+    </div>
+    </section>
+
+    <section>
+    <h3>Neck Chain</h3>
+    <div class="product-grid">
+        <img src="c1.jfif" alt="Chain">
+        <img src="c2.jfif" alt="Chain">
+        <img src="c3.jfif" alt="Chain">
+        <img src="c4.jfif" alt="Chain">
+        <img src="c5.jfif" alt="Chain">
+    </div>
+    </section>
+
+<section>
+    <h3> Hand Chain</h3>
+    <div class="product-grid">
+        <img src="h1.jfif" alt="Chain">
+        <img src="h2.avif" alt="Chain">
+        <img src="h3.jfif" alt="Chain">
+        <img src="h4.jfif" alt="Chain">
+        <img src="h5.jfif" alt="Chain">
+    </div>
+    </section>
+
+<section>
+    <h3>Wallet</h3>
+    <div class="product-grid">
+        <img src="ww1.jfif" alt="Wallet">
+        <img src="ww2.jfif" alt="Wallet">
+        <img src="ww3.jfif" alt="Wallet">
+        <img src="ww4.jfif" alt="Wallet">
+        <img src="ww5.jfif" alt="Wallet">
+    </div>
+    </section>
+
+    <section>
+    <h3>Cross Bag</h3>
+    <div class="product-grid">
+        <img src="cr1.jfif" alt="Cross Bag">
+        <img src="cr2.jfif" alt="Cross Bag">
+        <img src="cr3.jfif" alt="Cross Bag">
+        <img src="cr4.jfif" alt="Cross Bag">
+        <img src="cr5.jfif" alt="Cross Bag">
+    </div>
+    </section>
+
+<section>
+    <h3>Back Pack</h3>
+    <div class="product-grid">
+        <img src="bp5 (1).jfif" alt="Back Pack">
+        <img src="bp5 (2).jfif" alt="Back Pack">
+        <img src="bp5 (3).jfif" alt="Back Pack">
+        <img src="bp5 (4).jfif" alt="Back Pack">
+        <img src="bp5 (5).jfif" alt="Back Pack">
+    </div>
+    </section>
+
+     <h2>For Her</h2>
+      <section>
+    <h3>Jersey</h3>
+    <div class="product-grid">
+        <img src="j1.jfif" alt="Cross Bag">
+        <img src="j2.jfif" alt="Cross Bag">
+        <img src="j3.jfif" alt="Cross Bag">
+        <img src="j4.jfif" alt="Cross Bag">
+        <img src="j5.jfif" alt="Cross Bag">
+    </div>
+    </section>
+
+     <section>
+    <h3>Oversized Top</h3>
+    <div class="product-grid">
+        <img src="o1.jfif" alt="Oversized Top">
+        <img src="o2.jfif" alt="Oversized Top">
+        <img src="o3.jfif" alt="Oversized Top">
+        <img src="o4.jfif" alt="Oversized Top">
+        <img src="o5.jfif" alt="Oversized Top">
+    </div>
+    </section>
+
+    <section>
+    <h3>Baggy Pants</h3>
+    <div class="product-grid">
+        <img src="fb1.jfif" alt=">Baggy Pants">
+        <img src="fb2.jfif" alt=">Baggy Pants">
+        <img src="fb3.jfif" alt=">Baggy Pants">
+        <img src="fb4.jfif" alt=">Baggy Pants">
+        <img src="fb5.jfif" alt=">Baggy Pants">
+    </div>
+    </section>
+
+    <section>
+    <h3>Joggers</h3>
+    <div class="product-grid">
+        <img src="fJ1.jfif" alt="Jogger">
+        <img src="fJ2.jfif" alt="Jogger">
+        <img src="fJ3.jfif" alt="Jogger">
+        <img src="fJ4.jfif" alt="Jogger">
+        <img src="fJ5.jfif" alt="Jogger">
+    </div>
+</section>
+
+    <section>
+    <h3>Nicker</h3>
+    <div class="product-grid">
+        <img src="fn1.jfif" alt="Nicker">
+        <img src="fn2.jfif" alt="Nicker">
+        <img src="fn3.jfif" alt="Nicker">
+        <img src="fn4.jfif" alt="Nicker">
+        <img src="fn5.jfif" alt="Nicker">
+    </div>
+</section>
+
+    <section>
+    <h3>Jacket</h3>
+    <div class="product-grid">
+        <img src="jacketf5 (5).jfif" alt="Jacket">
+        <img src="jacketf5 (4).jfif" alt="Jacket">
+        <img src="jacketf5 (3).jfif" alt="Jacket">
+        <img src="jacketf5 (2).jfif" alt="Jacket">
+        <img src="jacketf5 (1).jfif" alt="Jacket">
+    </div>
+</section>
+
+    <section>
+    <h3>Crop Top</h3>
+    <div class="product-grid">
+        <img src="fc1.jfif" alt="Crop Top">
+        <img src="fc2.jfif" alt="Crop Top">
+        <img src="fc3.jfif" alt="Crop Top">
+        <img src="fc4.jfif" alt="Crop Top">
+        <img src="fc5.jfif" alt="Crop Top">
+    </div>
+</section>
+
+    <section>
+    <h3>Hoodie</h3>
+    <div class="product-grid">
+        <img src="fh1.jfif" alt="Hoodie">
+        <img src="fh2.jfif" alt="Hoodie">
+        <img src="fh3.jfif" alt="Hoodie">
+        <img src="fh4.jfif" alt="Hoodie">
+        <img src="fh5.jfif" alt="Hoodie">
+    </div>
+</section>
+
+    <section>
+    <h3>Face Cap</h3>
+    <div class="product-grid">
+        <img src="fcc1.jfif" alt="Face Cap">
+        <img src="fcc2.jfif" alt="Face Cap">
+        <img src="fcc3.jfif" alt="Face Cap">
+        <img src="fcc4.jfif" alt="Face Cap">
+        <img src="fcc5.jfif" alt="Face Cap">
+    </div>
+</section>
+
+     <section>
+    <h3>Eye Glasses</h3>
+    <div class="product-grid">
+        <img src="feg1.jfif" alt="Eye Glasses">
+        <img src="feg2.jfif" alt="Eye Glasses">
+        <img src="feg3.jfif" alt="Eye Glasses">
+        <img src="feg4.jpg" alt="Eye Glasses">
+        <img src="feg5.jfif" alt="Eye Glasses">
+    </div>
+</section>
+
+    <section>
+    <h3>Belt</h3>
+    <div class="product-grid">
+        <img src="fbb1.jfif" alt="Belt">
+        <img src="fbb2.jfif" alt="Belt">
+        <img src="fbb3.jfif" alt="Belt">
+        <img src="fbb4.jfif" alt="Belt">
+        <img src="fbb5.jfif" alt="Belt">
+    </div>
+</section>
+
+    <section>
+    <h3>Corporate shoe</h3>
+    <div class="product-grid">
+        <img src="fcs1.webp" alt="Coprate shoe">
+        <img src="fcs2.jfif" alt="Coprate shoe">
+        <img src="fcs3.jfif" alt="Coprate shoe">
+        <img src="fcs3.avif" alt="Coprate shoe">
+        <img src="fcs5.jfif" alt="Coprate shoe">
+    </div>
+</section>
+
+<section>
+    <h3>Shoes</h3>
+    <div class="product-grid">
+        <img src="fss1.jfif" alt="Shoes">
+        <img src="fss2.jfif" alt="Shoes">
+        <img src="fss3.jfif" alt="Shoes">
+        <img src="fss4.jfif" alt="Shoes">
+        <img src="fss5.jfif" alt="Shoes">
+    </div>
+</section>
+
+<section>
+    <h3>Casual Footwears</h3>
+    <div class="product-grid">
+        <img src="fcf1.jfif" alt="Casual Footwears">
+        <img src="fcf2.jfif" alt="Casual Footwears">
+        <img src="fcf3.jfif" alt="Casual Footwears">
+        <img src="fcf4.jfif" alt="Casual Footwears">
+        <img src="fcf5.jfif" alt="Casual Footwears">
+    </div>
+</section>
+
+    <section>
+    <h3>Wrist Watch</h3>
+    <div class="product-grid">
+        <img src="fww1.jfif" alt="Wrist Watch">
+        <img src="fww2.jfif" alt="Wrist Watch">
+        <img src="fww3.jfif" alt="Wrist Watch">
+        <img src="fww4.jfif" alt="Wrist Watch">
+        <img src="fww5.jfif" alt="Wrist Watch">
+    </div>
+</section>
+
+    <section>
+    <h3>Neck Chain</h3>
+    <div class="product-grid">
+        <img src="fnn1.jfif" alt="Neck Cain">
+        <img src="fnn2.jfif" alt="Neck Cain">
+        <img src="fnn3.jfif" alt="Neck Cain">
+        <img src="fnn4.jfif" alt="Neck Cain">
+        <img src="fnn5.jfif" alt="Neck Cain">
+    </div>
+</section>
+
+<section>
+    <h3>Hand Chain</h3>
+    <div class="product-grid">
+        <img src="fhh1.jfif" alt="Hand Chain">
+        <img src="fhh2.jfif" alt="Hand Chain">
+        <img src="fhh3.jfif" alt="Hand Chain">
+        <img src="fhh4.jfif" alt="Hand Chain">
+        <img src="fhh5.jfif" alt="Hand Chain">
+    </div>
+</section>
+
+    <section>
+    <h3> Cross Bag</h3>
+    <div class="product-grid">
+        <img src="fcb1.jfif" alt="Cross Bag">
+        <img src="fcb2.jfif" alt="Cross Bag">
+        <img src="fcb3.jfif" alt="Cross Bag">
+        <img src="fcb4.jfif" alt="Cross Bag">
+        <img src="fcb5.jfif" alt="Cross Bag">
+    </div>
+</section>
+
+
+<section class="about">
+<h2>About Us</h2>
+<p>
+BDF Luxe Wear is a unisex modern fashion brand built for confidence, comfort, and clean drip.
+We specialize in fashion accessories, premium streetwear and everyday essentials for male and female.
+Our focus is quality fabrics, timeless silhouettes, and standout finishing.
+Every piece is designed to elevate your personal style.
+We don’t chase trends — we set standards.
+From joggers to hoodies, every product delivers durability and edge.
+Our collections are curated for both casual and statement looks.
+We blend luxury with street culture seamlessly.
+BDF Luxe Wear represents bold identity and self-expression.
+We believe fashion should feel as good as it looks.
+Our mission is to provide accessible luxury without compromise.
+Each item is carefully selected and quality-checked.
+We value our customers and prioritize satisfaction.
+Fast response, clean delivery, and trusted service define us.
+BDF Luxe Wear is more than clothing — it’s a lifestyle.
+Built for movement, built for presence.
+Designed for those who move different.
+This is everyday luxury, redefined.
+</p>
+</section>
+
+<!-- Buyer Form -->
+<section>
+    <h2>Place Your Order</h2>
+ <form name="order-form" method="POST" netlify data-netlify="true" data-netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="order-form">
+<input type="hidden" name="bot-field">
+  
+        <label><strong>Select Outfits:</strong></label>
+<fieldset>
+<legend>For Him</legend>
+<div class="product-select">
+<label><input type="checkbox" name="products[]" value="Jogger (Him)"> Jogger</label>
+<label><input type="checkbox" name="products[]" value="Baggy Pants (Him)"> Baggy Pants</label>
+<label><input type="checkbox" name="products[]" value="Polo"> Polo</label>
+<label><input type="checkbox" name="products[]" value="Hoodie (Him)"> Hoodie</label>
+<label><input type="checkbox" name="products[]" value="Jacket (Him)"> Jacket</label>
+<label><input type="checkbox" name="products[]" value="Armless"> Armless</label>
+<label><input type="checkbox" name="products[]" value="Crop Top (Him)"> Crop Top</label>
+<label><input type="checkbox" name="products[]" value="Boxers"> Boxers</label>
+<label><input type="checkbox" name="products[]" value="Singlet"> Singlet</label>
+<label><input type="checkbox" name="products[]" value="Face Cap (Him)"> Face Cap</label>
+<label><input type="checkbox" name="products[]" value="Eye Glasses (Him)"> Eye Glasses</label>
+<label><input type="checkbox" name="products[]" value="Belt (Him)"> Belt</label>
+<label><input type="checkbox" name="products[]" value="Corporate Shoes (Him)"> Corporate Shoes</label>
+<label><input type="checkbox" name="products[]" value="Shoes (Him)"> Shoes</label>
+<label><input type="checkbox" name="products[]" value="Palm"> Palm</label>
+<label><input type="checkbox" name="products[]" value="Casual Footwears (Him)"> Casual Footwears</label>
+<label><input type="checkbox" name="products[]" value="Wrist Watch (Him)"> Wrist Watch</label>
+<label><input type="checkbox" name="products[]" value="Neck Chain (Him)"> Neck Chain</label>
+<label><input type="checkbox" name="products[]" value="Hand Chain (Him)"> Hand Chain</label>
+<label><input type="checkbox" name="products[]" value="Wallet"> Wallet</label>
+<label><input type="checkbox" name="products[]" value="Back Pack"> Back Pack</label>
+<label><input type="checkbox" name="products[]" value="Cross Bag (Him)"> Cross Bag</label>
+<label><input type="checkbox" name="products[]" value="Jersey (Him)"> Jersey</label>
+<label><input type="checkbox" name="products[]" value="Nicker (Him)"> Nicker</label>
+</div>
+</fieldset>
+
+<fieldset>
+<legend><h3>For Her</h3></legend>
+<div class="product-select">
+<label><input type="checkbox" name="products[]" value="Jogger (Her)"> Jogger</label>
+<label><input type="checkbox" name="products[]" value="Baggy Pants (Her)"> Baggy Pants</label>
+<label><input type="checkbox" name="products[]" value="Oversized Top"> Oversized Top</label>
+<label><input type="checkbox" name="products[]" value="Hoodie (Her)"> Hoodie</label>
+<label><input type="checkbox" name="products[]" value="Jacket (Her)"> Jacket</label>
+<label><input type="checkbox" name="products[]" value="Crop Top (Her)"> Crop Top</label>
+<label><input type="checkbox" name="products[]" value="Face Cap (Her)"> Face Cap</label>
+<label><input type="checkbox" name="products[]" value="Eye Glasses (Her)"> Eye Glasses</label>
+<label><input type="checkbox" name="products[]" value="Belt (Her)"> Belt</label>
+<label><input type="checkbox" name="products[]" value="Corporate Shoes (Her)"> Corporate Shoes</label>
+<label><input type="checkbox" name="products[]" value="Shoes (Her)"> Shoes</label>
+<label><input type="checkbox" name="products[]" value="Casual Footwears (Her)"> Casual Footwears</label>
+<label><input type="checkbox" name="products[]" value="Wrist Watch (Her)"> Wrist Watch</label>
+<label><input type="checkbox" name="products[]" value="Neck Chain (Her)"> Neck Chain</label>
+<label><input type="checkbox" name="products[]" value="Hand Chain (Her)"> Hand Chain</label>
+<label><input type="checkbox" name="products[]" value="Cross Bag (Her)"> Cross Bag</label>
+<label><input type="checkbox" name="products[]" value="Jersey (Her)"> Jersey</label>
+<label><input type="checkbox" name="products[]" value="Nicker (Her)"> Nicker</label>
+</div>
+</fieldset>
+
+        <!-- Your "For Him" and "For Her" checkboxes go here exactly as you have them -->
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{11}" required>
+
+        <label for="location">Delivery Location:</label>
+        <textarea id="location" name="location" rows="2" required></textarea>
+
+        <label for="message">Message/Details:</label>
+        <textarea id="message" name="message" rows="3"></textarea>
+
+        <button type="submit">Submit Order</button>
+    </form>
+</section>
+</main>
+
+<!-- Footer -->
+<footer style="background-color: black; color: gold; text-align: center; padding: 20px; margin-top: 40px;">
+    <p>© 2025 BDF Luxe Wear — Street Luxury Redefined</p>
+    <p>
+        <a href="mailto:olowookerebolaji13@gmail.com" style="color: gold; text-decoration: none;">Email Us</a> |
+        <a href="tel:08127379037" style="color: gold; text-decoration: none;">Call Us</a> 
+    </p>
+</footer>
+
